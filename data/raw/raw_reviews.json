@@ -1,0 +1,20 @@
+[
+  {
+    "review_id": "r1",
+    "app_id": "com.absa.bank",
+    "user": "user_001",
+    "rating": 5,
+    "review": "Great banking experience",
+    "review_date": "2025-01-01",
+    "source": "google_play"
+  },
+  {
+    "review_id": "r2",
+    "app_id": "com.absa.bank",
+    "user": "user_002",
+    "rating": 3,
+    "review": "App is slow sometimes",
+    "review_date": "2025-01-02",
+    "source": "google_play"
+  }
+]
